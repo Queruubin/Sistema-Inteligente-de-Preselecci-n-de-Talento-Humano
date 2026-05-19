@@ -1,4 +1,6 @@
-Para ejecutar el proyecto
+# Samuel Felipe Castelblanco Tellez
+
+### Para ejecutar el proyecto
 
 1. Frontend: bun install, bun run dev
 
@@ -14,5 +16,7 @@ Para que el proyecto funcione debe agregarse una API KEY de Google AI Studio en 
 
 # Configuración del LLM — Gemini vía OpenAI-compatible endpoint
 OPENAI_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
 OPENAI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+
 LLM_MODEL=gemini-2.5-flash
